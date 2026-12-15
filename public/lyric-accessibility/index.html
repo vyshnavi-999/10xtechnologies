@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lyric for Accessibility · 10X | Lyric</title>
+<meta name="description" content="Lyric lets people who find typing hard write by voice in any app, in Telugu and English. Free, private, on your phone.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=REM:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Matches the 10X | Lyric app: black, white text, glass cards, purple #512DA8 used sparingly. */
+  .lyric-pp, .lyric-pp * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #000; }
+  .lyric-pp {
+    --label: #F5F5F7;
+    --label2: rgba(235, 235, 245, .60);
+    --label3: rgba(235, 235, 245, .36);
+    --sep: rgba(255, 255, 255, .10);
+    --card: #1C1C1E;
+    --purple: #512DA8;
+    --accent: #A58BFF;
+    --green: #30D158;
+    background: #000;
+    color: var(--label);
+    font-family: "REM", -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    padding: 72px 20px 96px;
+  }
+  .lyric-pp .wrap { max-width: 640px; margin: 0 auto; }
+
+  /* header */
+  .lyric-pp .orb {
+    width: 72px; height: 72px; border-radius: 50%; position: relative; margin-bottom: 32px;
+    background: radial-gradient(circle at 50% 30%, #1d1a26 0%, #0b0a10 60%, #060509 100%);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.22), inset 0 -10px 18px rgba(255,255,255,.10), 0 12px 32px rgba(0,0,0,.6);
+  }
+  .lyric-pp .orb::before {   /* top highlight */
+    content: ""; position: absolute; left: 22%; top: 12%; width: 26%; height: 12%;
+    border-radius: 50%; background: rgba(255,255,255,.55); transform: rotate(-28deg); filter: blur(.5px);
+  }
+  .lyric-pp .orb::after {    /* the light line */
+    content: ""; position: absolute; left: 4%; right: 4%; top: 50%; height: 2px; border-radius: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent) 30%, #fff 50%, var(--accent) 70%, transparent);
+    box-shadow: 0 0 8px rgba(165,139,255,.7);
+  }
+  .lyric-pp .eyebrow { font-size: 15px; color: var(--label2); margin-bottom: 8px; }
+  .lyric-pp h1 { font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -.01em; }
+  .lyric-pp .meta { margin-top: 12px; font-size: 15px; color: var(--label3); }
+  .lyric-pp .intro { margin-top: 24px; color: var(--label2); }
+  .lyric-pp .intro b { color: var(--label); font-weight: 500; }
+
+  /* section label, like "Setup" / "Checks" in the app */
+  .lyric-pp h2 { font-size: 15px; font-weight: 500; color: var(--label2); margin: 48px 20px 10px; }
+
+  /* glass card group */
+  .lyric-pp .group {
+    background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,0) 60%), var(--card);
+    border-radius: 20px; overflow: hidden;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .lyric-pp .row { padding: 18px 20px; }
+  .lyric-pp .row + .row { border-top: 1px solid var(--sep); margin-left: 20px; padding-left: 0; }
+  .lyric-pp .row h3 { font-size: 17px; font-weight: 500; }
+  .lyric-pp .row p, .lyric-pp .row li { font-size: 15px; color: var(--label2); }
+  .lyric-pp .row p { margin-top: 4px; }
+  .lyric-pp .row p + p { margin-top: 10px; }
+  .lyric-pp .row ul { margin: 8px 0 0 18px; }
+  .lyric-pp .row li { margin-top: 4px; }
+  .lyric-pp .row li::marker { color: var(--label3); }
+
+  /* "short version": status-style rows with a green dot */
+  .lyric-pp .check { display: flex; gap: 16px; align-items: baseline; }
+  .lyric-pp .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--green); transform: translateY(-2px); }
+  .lyric-pp .check span { font-size: 17px; }
+
+  .lyric-pp a { color: var(--accent); text-decoration: none; }
+  .lyric-pp a:hover { text-decoration: underline; }
+  .lyric-pp .contact p { color: var(--label); font-size: 17px; }
+  .lyric-pp .contact .sub { color: var(--label2); font-size: 15px; }
+
+  .lyric-pp footer { margin-top: 64px; text-align: center; font-size: 13px; color: var(--label3); }
+
+  @media (max-width: 480px) {
+    .lyric-pp { padding-top: 48px; }
+    .lyric-pp h1 { font-size: 34px; }
+  }
+
+  /* accessibility page */
+  .lyric-pp .lead { margin-top: 16px; font-size: 20px; line-height: 1.4; color: var(--label); }
+  .lyric-pp .steps { counter-reset: s; }
+  .lyric-pp .steps .row { display: flex; gap: 16px; }
+  .lyric-pp .steps .row::before {
+    counter-increment: s; content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 15px; font-weight: 500; color: var(--label);
+    background: rgba(81,45,168,.55); box-shadow: inset 0 0 0 1px rgba(165,139,255,.35);
+  }
+</style>
+</head>
+<body>
+<main class="lyric-pp">
+  <div class="wrap">
+    <div class="orb" aria-hidden="true"></div>
+    <p class="eyebrow">10X | Lyric</p>
+    <h1>Lyric for Accessibility</h1>
+    <p class="lead">Keyboards don’t work for everyone.</p>
+    <p class="intro">For people with shaky hands, pain, weak eyesight or difficulty reading and writing, typing on a phone is slow, tiring or impossible. In Telugu it is harder still. Lyric lets you <b>write with your voice in any app</b>: speak in Telugu or English and Lyric types it for you.</p>
+
+    <h2>Who Lyric is for</h2>
+    <div class="group">
+      <div class="row"><h3>Tremor, Parkinson’s and other motor impairments</h3><p>No small keys to hit. One large orb: tap it, speak, tap again.</p></div>
+      <div class="row"><h3>Arthritis, hand pain and repetitive strain (RSI)</h3><p>Write long messages without typing a single letter.</p></div>
+      <div class="row"><h3>Low vision</h3><p>No need to find letters on a small keyboard. The orb can be made up to twice its size, and Lyric gives a tap you can feel and a sound you can hear when it starts and stops listening.</p></div>
+      <div class="row"><h3>Dyslexia and difficulty reading or writing</h3><p>Say it the way you talk. Lyric writes it in Telugu letters, in English letters, or mixed, whichever you can read best.</p></div>
+      <div class="row"><h3>Older people and anyone new to smartphones</h3><p>If typing Telugu on a phone feels slow, painful or frustrating, just talk.</p></div>
+    </div>
+
+    <h2>How it works</h2>
+    <div class="group steps">
+      <div class="row"><div><h3>Open any text box</h3><p>WhatsApp, Gmail, messages, notes, search. A small glass orb appears just above your keyboard.</p></div></div>
+      <div class="row"><div><h3>Tap the orb and speak</h3><p>It turns purple while it listens. Speak naturally in Telugu, English or both.</p></div></div>
+      <div class="row"><div><h3>Tap again</h3><p>Your words are typed into the text box for you. That’s it.</p></div></div>
+    </div>
+
+    <h2>Made to be easy</h2>
+    <div class="group">
+      <div class="row check"><i class="dot"></i><span>Works in every app where you can type.</span></div>
+      <div class="row check"><i class="dot"></i><span>One large orb instead of small keys, and you can make it bigger.</span></div>
+      <div class="row check"><i class="dot"></i><span>A tap you can feel and a sound you can hear when Lyric starts and stops listening.</span></div>
+      <div class="row check"><i class="dot"></i><span>Lyric remembers your spelling of names and words once you correct it.</span></div>
+      <div class="row check"><i class="dot"></i><span>Every dictation is kept with its voice clip, so you can listen back and copy it again.</span></div>
+      <div class="row check"><i class="dot"></i><span>Free. No account, no ads.</span></div>
+    </div>
+
+    <h2>Private by design</h2>
+    <div class="group">
+      <div class="row"><p>Lyric turns your voice into text with a speech model that runs on your phone. What you say is never uploaded, and Lyric collects no personal data. Read the <a href="https://www.10xtechnologies.tech/lyric-privacypolicy">privacy policy</a>.</p></div>
+    </div>
+
+    <h2>Why Lyric uses Android’s Accessibility service</h2>
+    <div class="group">
+      <div class="row">
+        <p>Android has no other way for an app to type into text boxes in other apps. Lyric uses the Accessibility service only to:</p>
+        <ul>
+          <li>notice when you are in a text box, so the orb appears above your keyboard;</li>
+          <li>type the words you spoke into that text box;</li>
+          <li>notice when you change a word Lyric typed, so it can offer to remember your spelling.</li>
+        </ul>
+        <p>Lyric stays out of banking and payment apps and password fields. It does not collect, store or send what is on your screen.</p>
+      </div>
+    </div>
+
+    <h2>Languages</h2>
+    <div class="group">
+      <div class="row"><p>Telugu and English today, including the mix most people really speak. More Indian languages are on the way.</p></div>
+    </div>
+
+    <h2>Tell us what would help</h2>
+    <div class="group contact">
+      <div class="row"><p class="sub">If you or someone you care for lives with a disability, we would love to hear how Lyric works for you and what would make it better.</p></div>
+      <div class="row"><p class="sub">Email</p><p><a href="mailto:manibhavan@10xtechnologies.tech">manibhavan@10xtechnologies.tech</a></p></div>
+    </div>
+
+    <footer>Lyric by 10X Technologies</footer>
+  </div>
+</main>
+</body>
+</html>
