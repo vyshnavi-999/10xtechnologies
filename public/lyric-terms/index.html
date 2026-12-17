@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms of Use · 10X | Lyric</title>
+<meta name="description" content="The Terms of Use for the 10X | Lyric app.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=REM:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Matches the 10X | Lyric app: black, white text, glass cards, purple #512DA8 used sparingly. */
+  .lyric-pp, .lyric-pp * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #000; }
+  .lyric-pp {
+    --label: #F5F5F7;
+    --label2: rgba(235, 235, 245, .60);
+    --label3: rgba(235, 235, 245, .36);
+    --sep: rgba(255, 255, 255, .10);
+    --card: #1C1C1E;
+    --purple: #512DA8;
+    --accent: #A58BFF;
+    --green: #30D158;
+    background: #000;
+    color: var(--label);
+    font-family: "REM", -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    padding: 72px 20px 96px;
+  }
+  .lyric-pp .wrap { max-width: 640px; margin: 0 auto; }
+
+  /* header */
+  .lyric-pp .orb {
+    width: 72px; height: 72px; border-radius: 50%; position: relative; margin-bottom: 32px;
+    background: radial-gradient(circle at 50% 30%, #1d1a26 0%, #0b0a10 60%, #060509 100%);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.22), inset 0 -10px 18px rgba(255,255,255,.10), 0 12px 32px rgba(0,0,0,.6);
+  }
+  .lyric-pp .orb::before {   /* top highlight */
+    content: ""; position: absolute; left: 22%; top: 12%; width: 26%; height: 12%;
+    border-radius: 50%; background: rgba(255,255,255,.55); transform: rotate(-28deg); filter: blur(.5px);
+  }
+  .lyric-pp .orb::after {    /* the light line */
+    content: ""; position: absolute; left: 4%; right: 4%; top: 50%; height: 2px; border-radius: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent) 30%, #fff 50%, var(--accent) 70%, transparent);
+    box-shadow: 0 0 8px rgba(165,139,255,.7);
+  }
+  .lyric-pp .eyebrow { font-size: 15px; color: var(--label2); margin-bottom: 8px; }
+  .lyric-pp h1 { font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -.01em; }
+  .lyric-pp .meta { margin-top: 12px; font-size: 15px; color: var(--label3); }
+  .lyric-pp .intro { margin-top: 24px; color: var(--label2); }
+  .lyric-pp .intro b { color: var(--label); font-weight: 500; }
+
+  /* section label, like "Setup" / "Checks" in the app */
+  .lyric-pp h2 { font-size: 15px; font-weight: 500; color: var(--label2); margin: 48px 20px 10px; }
+
+  /* glass card group */
+  .lyric-pp .group {
+    background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,0) 60%), var(--card);
+    border-radius: 20px; overflow: hidden;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .lyric-pp .row { padding: 18px 20px; }
+  .lyric-pp .row + .row { border-top: 1px solid var(--sep); margin-left: 20px; padding-left: 0; }
+  .lyric-pp .row h3 { font-size: 17px; font-weight: 500; }
+  .lyric-pp .row p, .lyric-pp .row li { font-size: 15px; color: var(--label2); }
+  .lyric-pp .row p { margin-top: 4px; }
+  .lyric-pp .row p + p { margin-top: 10px; }
+  .lyric-pp .row ul { margin: 8px 0 0 18px; }
+  .lyric-pp .row li { margin-top: 4px; }
+  .lyric-pp .row li::marker { color: var(--label3); }
+
+  /* "short version": status-style rows with a green dot */
+  .lyric-pp .check { display: flex; gap: 16px; align-items: baseline; }
+  .lyric-pp .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--green); transform: translateY(-2px); }
+  .lyric-pp .check span { font-size: 17px; }
+
+  .lyric-pp a { color: var(--accent); text-decoration: none; }
+  .lyric-pp a:hover { text-decoration: underline; }
+  .lyric-pp .contact p { color: var(--label); font-size: 17px; }
+  .lyric-pp .contact .sub { color: var(--label2); font-size: 15px; }
+
+  .lyric-pp footer { margin-top: 64px; text-align: center; font-size: 13px; color: var(--label3); }
+
+  @media (max-width: 480px) {
+    .lyric-pp { padding-top: 48px; }
+    .lyric-pp h1 { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+<main class="lyric-pp">
+  <div class="wrap">
+    <div class="orb" aria-hidden="true"></div>
+    <p class="eyebrow">10X | Lyric</p>
+    <h1>Terms of Use</h1>
+    <p class="meta">Last updated 18 December 2026 · Version 1.1</p>
+    <p class="intro">These Terms of Use ("<b>Terms</b>") are a legal agreement between you and <b>Pikachu Global Technologies Private Limited</b>, a company incorporated in India and doing business as <b>10X Technologies</b> ("<b>10X</b>", "<b>we</b>", "<b>us</b>"), with its registered office at Opp OPS, M.M.Donka (O), Ongole, Prakasam 523002, Andhra Pradesh, India.</p>
+    <p class="intro">They cover the 10X Lyric app ("<b>Lyric</b>" or the "<b>App</b>"), the speech and language models used by the App (the "<b>Model</b>"), our servers, and everything that comes with them (together, the "<b>Service</b>").</p>
+    <p class="intro"><b>By tapping "Agree and download", or by installing, downloading or using Lyric or the Model, you agree to these Terms and to our <a href="https://www.10xtechnologies.tech/lyric-privacypolicy">Privacy Policy</a>. If you do not agree, do not download the Model and do not use Lyric.</b></p>
+
+    <h2>1. Who may use Lyric</h2>
+    <div class="group">
+      <div class="row"><p>1.1 You must be at least <b>13 years old</b>. If you are under 18, you may use Lyric only with the permission of a parent or legal guardian, who agrees to these Terms on your behalf.</p></div>
+      <div class="row"><p>1.2 Contribute (sharing recordings with us), when it is available, is only for people aged <b>18 or older</b>.</p></div>
+      <div class="row"><p>1.3 You must not use Lyric if the law where you live forbids it, or if we have previously ended your access.</p></div>
+    </div>
+
+    <h2>2. Your licence</h2>
+    <div class="group">
+      <div class="row"><p>2.1 As long as you follow these Terms, 10X gives you a <b>limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable</b> licence to install Lyric from Google Play on devices you own or control, and to use it for your own typing and dictation.</p></div>
+      <div class="row"><p>2.2 <b>Personal use includes using Lyric to type your own messages, emails and documents, including for your job.</b> What is not allowed is turning Lyric, the Model or the Service into a product, service or business of your own or for others (see section 3).</p></div>
+      <div class="row"><p>2.3 The Model is licensed to you <b>only to run inside the official Lyric app</b>, on the device it was downloaded to. It is licensed, not sold.</p></div>
+      <div class="row"><p>2.4 Lyric is currently free. If we add paid features in future, we will show you their price and any extra terms before you buy, and the paid features will be optional.</p></div>
+      <div class="row"><p>2.5 Everything not expressly granted in these Terms is reserved by 10X.</p></div>
+    </div>
+
+    <h2>3. What you must not do</h2>
+    <div class="group">
+      <div class="row"><p>You must not, and must not help, allow or pay anyone else to:</p></div>
+      <div class="row"><h3>The Model</h3></div>
+      <div class="row"><p>3.1 copy, extract, download outside the App, export, dump from memory, decrypt, unlock or otherwise take the Model or any part of it (including its files, weights, parameters, graphs, vocabulary or encryption keys) out of the App;</p></div>
+      <div class="row"><p>3.2 use the Model, or any part, copy or derivative of it, outside the official Lyric app;</p></div>
+      <div class="row"><p>3.3 use the Model, its outputs, or any data obtained from Lyric to <b>train, fine-tune, distil or build</b> any other speech, language or AI model, product or service;</p></div>
+      <div class="row"><p>3.4 try to reconstruct the Model by sending it inputs and studying its outputs (model extraction or distillation);</p></div>
+      <div class="row"><p>3.5 remove, alter, hide, or try to detect or defeat any copyright notice, licence notice, watermark, fingerprint or other identifier in the Model or the App.</p></div>
+      <div class="row"><h3>The App and our systems</h3></div>
+      <div class="row"><p>3.6 reverse engineer, decompile, disassemble, decode, unpack, patch, modify, repackage or create derivative works of the App, except where applicable law expressly allows it despite this restriction;</p></div>
+      <div class="row"><p>3.7 get around, disable, fool or interfere with any security or protection, including encryption, Google Play Integrity checks, device checks, licence checks, rate limits or Android Keystore protections. This includes using modified, emulated or rooted devices, hooking tools, root-hiding tools or altered app versions <b>to obtain the Model or to avoid these protections</b>;</p></div>
+      <div class="row"><p>3.8 access, call, scrape, overload, probe or test our servers, APIs or file storage in any way other than through normal use of the official App, or use our download links, keys or app credentials outside the App;</p></div>
+      <div class="row"><p>3.9 install Lyric from anywhere other than Google Play, or share, mirror or distribute the App or the Model files.</p></div>
+      <div class="row"><h3>Commercial and other misuse</h3></div>
+      <div class="row"><p>3.10 sell, resell, rent, lease, lend, sublicense, share, publish, host or otherwise make the App, the Model or the Service available to anyone else, whether paid or free;</p></div>
+      <div class="row"><p>3.11 use the App, the Model or the Service to offer any service to others (for example a transcription, dictation, captioning, voice-typing or AI service), or as part of any product, platform, device or software of your own or of others;</p></div>
+      <div class="row"><p>3.12 use any automated system, bot or script to operate the App or the Service, or use Lyric at a volume or in a way that no individual person would;</p></div>
+      <div class="row"><p>3.13 use Lyric for anything illegal, harmful or abusive, including recording or transcribing people without the consent the law requires, harassment, fraud, impersonation or surveillance;</p></div>
+      <div class="row"><p>3.14 use Lyric's Accessibility permission, or any text Lyric can see, for anything other than Lyric's own voice typing;</p></div>
+      <div class="row"><p>3.15 send us, through Contribute or Report a problem, anything that is not yours to share, anything illegal, or other people's voices or personal data without their permission.</p></div>
+      <div class="row"><p>If you are a business and want to use Lyric's models in your own product or service, contact us at the email in section 15 about a business licence.</p></div>
+    </div>
+
+    <h2>4. Who owns what</h2>
+    <div class="group">
+      <div class="row"><p>4.1 The App, the Model, our servers and all related software, designs, data, trade secrets, trademarks (including "10X", "Lyric" and "10X Lyric") and all intellectual property in them <b>belong to 10X or its licensors</b>. They are protected by the Copyright Act, 1957, the Information Technology Act, 2000, the law on confidential information and trade secrets, and international treaties.</p></div>
+      <div class="row"><p>4.2 <b>The Model's weights and parameters are confidential information and a trade secret of 10X</b>, except for third-party components covered by section 5. The Model may contain marks that identify it as ours.</p></div>
+      <div class="row"><p>4.3 What you say and type with Lyric belongs to you. Lyric converts your speech to text on your device. See the Privacy Policy.</p></div>
+      <div class="row"><p>4.4 If you send us ideas, suggestions or feedback, we may use them freely, without any obligation or payment to you.</p></div>
+    </div>
+
+    <h2>5. Third-party and open-source components</h2>
+    <div class="group">
+      <div class="row"><p>5.1 Lyric includes software and model components made by others, used under their own licences (for example, open-source runtimes and pretrained models we have adapted). Their names, licences and required attributions are listed in the App under <b>Settings &gt; Open-source notices</b>.</p></div>
+      <div class="row"><p>5.2 Where a third-party licence gives you rights that these Terms would otherwise restrict, that licence governs that component, and nothing in these Terms limits those rights. These Terms govern everything else, including 10X's own modifications and the Model as a whole.</p></div>
+    </div>
+
+    <h2>6. Contributions</h2>
+    <div class="group">
+      <div class="row"><p>This section applies only if and when Contribute is available in the App and you choose to use it.</p></div>
+      <div class="row"><p>6.1 By using Contribute, you confirm you are 18 or older, the recordings and text are yours, and you have the right to share them.</p></div>
+      <div class="row"><p>6.2 You give 10X a <b>worldwide, perpetual, royalty-free, transferable and sublicensable licence</b> to store, copy, edit, listen to, analyse and use your contributions to research, build, train and improve 10X's models and products, as described in the Privacy Policy and on the Contribute screen.</p></div>
+      <div class="row"><p>6.3 Contribute is optional and unpaid. You can turn it off at any time.</p></div>
+      <div class="row"><p>6.4 You can ask us to delete the recordings and text you have contributed, and we will delete the stored copies as described in the Privacy Policy. Contributions that have already been used to train a model cannot be removed from that trained model, but we will not use deleted contributions in any future training.</p></div>
+    </div>
+
+    <h2>7. Privacy and security checks</h2>
+    <div class="group">
+      <div class="row"><p>7.1 How we handle data is explained in the <b>Privacy Policy</b>, which forms part of these Terms.</p></div>
+      <div class="row"><p>7.2 To protect the Model, when Lyric downloads it, the App asks Google Play to confirm that the App and the device are genuine. Our server records limited technical details of that request (time, a random install ID created by Lyric, IP address, app version and the result) for security and fraud prevention, as described in the Privacy Policy. This does not include your voice or anything you dictate.</p></div>
+    </div>
+
+    <h2>8. Protection and enforcement</h2>
+    <div class="group">
+      <div class="row"><p>8.1 We use technical measures to protect the App and the Model, and we may change them at any time.</p></div>
+      <div class="row"><p>8.2 We may refuse to provide the Model to, or stop the Service for, any device or install that we reasonably believe is modified, compromised or being used in breach of these Terms.</p></div>
+      <div class="row"><p>8.3 <b>Breaking section 3 is a serious breach</b> and may cause 10X harm that money alone cannot repair. In addition to any other rights we have under law, 10X may:</p></div>
+      <div class="row"><ul><li>(a) end your licence immediately;</li><li>(b) seek an injunction or other court order to stop the breach;</li><li>(c) claim damages and our reasonable legal costs; and</li><li>(d) report the matter to the relevant authorities, including under the Information Technology Act, 2000 and the Copyright Act, 1957.</li></ul></div>
+      <div class="row"><p>8.4 You are responsible for, and agree to compensate 10X for, losses, damages and reasonable legal costs that 10X suffers because you broke these Terms or misused the Service.</p></div>
+    </div>
+
+    <h2>9. Ending these Terms</h2>
+    <div class="group">
+      <div class="row"><p>9.1 You can stop at any time by uninstalling Lyric. Uninstalling deletes the App, the Model and the data Lyric stores on your device.</p></div>
+      <div class="row"><p>9.2 Your licence ends automatically if you break these Terms. When it ends, you must stop using Lyric and delete every copy of the App and the Model.</p></div>
+      <div class="row"><p>9.3 Sections 3, 4, 6.2, 6.4, 8, 10, 11, 13 and 14 continue after these Terms end.</p></div>
+    </div>
+
+    <h2>10. No warranty</h2>
+    <div class="group">
+      <div class="row"><p>Lyric is provided <b>"as is" and "as available"</b>. Speech recognition can make mistakes, so always check text before you send it. To the fullest extent the law allows, 10X gives no warranty of any kind, express or implied, including about accuracy, fitness for a particular purpose, or uninterrupted or error-free operation. Do not rely on Lyric where a mistake could cause harm, for example in medical, legal, financial or emergency situations.</p></div>
+    </div>
+
+    <h2>11. Limit of liability</h2>
+    <div class="group">
+      <div class="row"><p>To the fullest extent the law allows:</p></div>
+      <div class="row"><ul><li>10X is not liable for any indirect, incidental, special or consequential loss, or for lost data, profits or messages.</li><li>10X's total liability to you for anything related to the Service is limited to <b>₹1,000</b> or the amount you have paid us in the 12 months before the claim, whichever is higher.</li></ul></div>
+      <div class="row"><p>Nothing in these Terms limits any liability that cannot be limited under applicable law, or any rights you have as a consumer that cannot be waived.</p></div>
+    </div>
+
+    <h2>12. Changes to these Terms</h2>
+    <div class="group">
+      <div class="row"><p>We may update these Terms. If a change is important, Lyric will show you the new Terms and ask you to agree before you continue. Lyric records the version and date of the Terms you agreed to. If you don't agree to the new Terms, stop using Lyric and uninstall it.</p></div>
+    </div>
+
+    <h2>13. Law and courts</h2>
+    <div class="group">
+      <div class="row"><p>These Terms are governed by the laws of <b>India</b>. Subject to any non-waivable rights you have as a consumer, the courts at <b>Ongole, Andhra Pradesh</b> have exclusive jurisdiction over disputes about these Terms or the Service. 10X may also seek urgent relief in any competent court to protect its intellectual property or confidential information.</p></div>
+    </div>
+
+    <h2>14. General</h2>
+    <div class="group">
+      <div class="row"><ul><li><b>Whole agreement:</b> these Terms and the Privacy Policy are the whole agreement between you and 10X about the Service.</li><li><b>Severability:</b> if any part of these Terms is found unenforceable, the rest still applies, and that part is applied as far as the law allows.</li><li><b>No waiver:</b> if we don't enforce something straight away, we can still enforce it later.</li><li><b>Transfer:</b> you may not transfer these Terms. We may transfer them, for example as part of a merger, acquisition or sale of assets.</li><li><b>Google Play:</b> Google's own terms also apply to your download. These Terms are between you and 10X, not Google, and Google is not responsible for Lyric.</li><li><b>Language:</b> if we provide these Terms in another language and there is any difference, the English version applies.</li></ul></div>
+    </div>
+
+    <h2>15. Contact and grievances</h2>
+    <div class="group">
+      <div class="row"><p>For questions, problems, business licences or complaints about Lyric or these Terms, contact:</p></div>
+      <div class="row"><p><b>Grievance Officer:</b> Mani Bhavan Sattenapalli, Founder and CEO<br><b>Email:</b> manibhavan@10xtechnologies.tech<br><b>Address:</b> Pikachu Global Technologies Private Limited (10X Technologies), Opp OPS, M.M.Donka (O), Ongole, Prakasam 523002, Andhra Pradesh, India</p></div>
+      <div class="row"><p>We will acknowledge complaints within 48 hours and aim to resolve them within 30 days.</p></div>
+    </div>
+
+    <footer>Lyric by 10X Technologies</footer>
+  </div>
+</main>
+</body>
+</html>
